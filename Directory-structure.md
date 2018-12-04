@@ -1,0 +1,25 @@
+### Here is the directory structure
+╔SpinnerTool
+╠══data
+║  ╠══pictures
+║  ║  ╠══icon.jpg
+║  ║  ╚══screenshot.jpg
+║  ╚══workshop --- Workshop publish stuff
+║     ╠══addon.json
+║     ╠══addon.txt
+║     ╚══key.txt
+╠══license
+╠══lua --- Sources directory
+║  ╠══entities
+║  ║  ╚══sent_spinner.lua --- Spinner SENT definition
+║  ╠══spinner --- Dedicated script Lua folder
+║  ║  ╚══lang --- Translations
+║  ║     ╠══bg.lua
+║  ║     ╚══ja.lua
+║  ╚══weapons --- Tool manager script
+║     ╚══gmod_tool
+║        ╚══stools
+║           ╚══spinner.lua
+╠══readme.md 
+╚══workshop_publish.bat --- Handles workshop publishment
+```
