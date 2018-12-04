@@ -2,7 +2,7 @@
 ```sql
 ╔SpinnerTool
 ╠══data
-║  ╠══pictures
+║  ╠══pictures --- Icons and crap
 ║  ║  ╠══icon.jpg
 ║  ║  ╚══screenshot.jpg
 ║  ╚══workshop --- Workshop publish stuff
