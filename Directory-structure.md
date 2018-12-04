@@ -1,5 +1,5 @@
 ### Here is the directory structure
-```sql
+````sql
 ╔SpinnerTool
 ╠══data
 ║  ╠══pictures --- Icons and crap
@@ -20,7 +20,7 @@
 ║  ╚══weapons --- Tool manager script
 ║     ╚══gmod_tool
 ║        ╚══stools
-║           ╚══`[`spinner.lua`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/lua/weapons/gmod_tool/stools`/spinner.lua)
+║           ╚══[`spinner.lua`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/lua/weapons/gmod_tool/stools/spinner.lua)
 ╠══readme.md 
 ╚══workshop_publish.bat --- Handles workshop publishment
-```
+````
