@@ -1,5 +1,5 @@
 ### Here is the directory structure
-```
+```lua
 ╔SpinnerTool
 ╠══data
 ║  ╠══pictures
