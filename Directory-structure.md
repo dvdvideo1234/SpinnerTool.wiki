@@ -1,5 +1,5 @@
 ### Here is the directory structure
-```cpp
+```sql
 ╔SpinnerTool
 ╠══data
 ║  ╠══pictures
