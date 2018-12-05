@@ -1,5 +1,5 @@
 ### Here is the directory structure
-﻿`╔`SpinnerTool  `╔`SpinnerTool  
+`╔`SpinnerTool  
 `╠═══`[`data`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data)  
 `║...╠═══`[`pictures`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/pictures)  
 `║...║...╠═══`[`icon.jpg`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/pictures/icon.jpg) [111kB]  
