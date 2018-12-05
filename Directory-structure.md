@@ -1,26 +1,24 @@
 ### Here is the directory structure
-````sql
-╔SpinnerTool
-╠══data
-║  ╠══pictures --- Icons and crap
-║  ║  ╠══icon.jpg
-║  ║  ╚══screenshot.jpg
-║  ╚══workshop --- Workshop publish stuff
-║     ╠══addon.json
-║     ╠══addon.txt
-║     ╚══key.txt
-╠══license
-╠══lua --- Sources directory
-║  ╠══entities
-║  ║  ╚══sent_spinner.lua --- Spinner SENT definition
-║  ╠══spinner --- Dedicated script Lua folder
-║  ║  ╚══lang --- Translations
-║  ║     ╠══bg.lua
-║  ║     ╚══ja.lua
-║  ╚══weapons --- Tool manager script
-║     ╚══gmod_tool
-║        ╚══stools
-║           ╚══[`spinner.lua`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/lua/weapons/gmod_tool/stools/spinner.lua)
-╠══readme.md 
-╚══workshop_publish.bat --- Handles workshop publishment
-````
+﻿`╔`SpinnerTool
+`╠══`data
+`║  ╠══`pictures
+`║  ║  ╠══`icon.jpg [111 754 kB]
+`║  ║  ╚══`screenshot.jpg [1 075 147 kB]
+`║  ╚══`workshop
+`║     ╠══`addon.json [308 kB]
+`║     ╠══`addon.txt [101 kB]
+`║     ╚══`key.txt [9 kB]
+`╠══`license [34 500 kB]
+`╠══`lua
+`║  ╠══`entities
+`║  ║  ╚══`sent_spinner.lua [16 628 kB]
+`║  ╠══`spinner
+`║  ║  ╚══`lang
+`║  ║     ╠══`bg.lua [4 029 kB]
+`║  ║     ╚══`ja.lua [3 812 kB]
+`║  ╚══`weapons
+`║     ╚══`gmod_tool
+`║        ╚══`stools
+`║           ╚══`spinner.lua [32 695 kB]
+`╠══`readme.md [7 625 kB]
+`╚══`workshop_publish.bat [1 429 kB]
