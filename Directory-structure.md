@@ -5,9 +5,9 @@
 `║...║...╠═══`[`icon.jpg`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/pictures/icon.jpg) [111kB]  
 `║...║...╚═══`[`screenshot.jpg`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/pictures/screenshot.jpg) [175kB]  
 `║...╚═══`[`workshop`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/workshop)  
-`║.......╠═══`[`addon.json`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/workshop/addon.json) [kB]  
-`║.......╠═══`[`addon.txt`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/workshop/addon.txt) [kB]  
-`║.......╚═══`[`key.txt`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/workshop/key.txt) [kB]  
+`║.......╠═══`[`addon.json`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/workshop/addon.json) [308B]  
+`║.......╠═══`[`addon.txt`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/workshop/addon.txt) [101B]  
+`║.......╚═══`[`key.txt`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/data/workshop/key.txt) [9B]  
 `╠═══`[`license`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/license) [34kB]  
 `╠═══`[`lua`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/lua)  
 `║...╠═══`[`entities`](https://github.com/dvdvideo1234/SpinnerTool/blob/master/lua/entities)  
